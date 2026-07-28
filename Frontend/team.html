@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<button onclick="location.href='index.html'">Home</button>
+
+<h1>Team Page</h1>
+
+<!-- Register Team-->
+
+<form >
+    <h2>Regisetr Team</h2>
+<input type="text" id="teamname" placeholder="Team Name">
+<input type="text" id="coachname" placeholder="Coach Name">
+<input type="text" id="homeground" placeholder="Home Ground">
+
+<button type="button" onclick="registerTeam()">Register</button>
+<button type="reset">Clear</button>
+<p id="registerTeam"></p>
+
+</form>
+
+<!-- Get Team-->
+<form>
+<h2>Get Team</h2>
+<input type="text" id="name" placeholder="Team Name">
+
+<button type="button" onclick="getTeam()">Get</button>
+<button type="reset">Clear</button>
+<p id="getTeam"></p>
+
+</form>
+
+<!-- Update Team-->
+
+<form >
+    <h2>update Team</h2>
+
+<input type="number" id="tid" placeholder="Team Id">
+<input type="text" id="tname" placeholder="Team Name">
+<input type="text" id="cname" placeholder="Coach Name">
+<input type="text" id="ground" placeholder="Home Ground">
+
+<button type="button" onclick="updateTeam()">Update</button>
+<button type="reset">Clear</button>
+<p id="updateTeam"></p>
+</form>
+
+
+<!-- Delete Team-->
+
+<form >
+    <h2>Delete Team</h2>
+    <input type="text" id="tename" placeholder="Team Name">
+
+    <button type="button" onclick="deleteTeam()">Delete</button>
+    <button type="reset">Clear</button>
+    <p id="deleteTeam"></p>
+</form>
+
+<script src="./sample.js"></script>
+</body>
+</html>

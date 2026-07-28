@@ -6,6 +6,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.annotation.CreatedDate;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -19,6 +20,7 @@ import com.skillio.repository.TeamRepository;
 import com.skillio.service.MatchService;
 
 @RestController
+@CrossOrigin("*")
 public class MatchController {
 @Autowired
 private MatchService ms;
@@ -42,8 +44,8 @@ public ResponseEntity<Match> addMatch(@RequestBody Match mt) {
 	return ResponseEntity.ok(md);
 }
 
-@PutMapping("/updateplayer")
-public ResponseEntity<Match> updateMatch(@RequestParam("up")Long id, @RequestBody Match mt) {
+@PutMapping("/updatematch")
+public ResponseEntity<Match> updateMatch(@RequestParam("um")Long id, @RequestBody Match mt) {
 	Match md= ms.updateMatch(id,mt);
 	return ResponseEntity.ok(md);
 }

@@ -1,0 +1,259 @@
+
+/* ============================================================
+   Cricket Management System — Bright Modern / Glass Theme
+   ============================================================ */
+ 
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+ 
+:root {
+  --blue: #2e6bff;
+  --blue-2: #6a8dff;
+  --teal: #00c896;
+  --teal-2: #34e0b3;
+  --coral: #ff6b4a;
+  --coral-2: #ff9466;
+  --violet: #8b5cf6;
+  --violet-2: #b794f6;
+ 
+  --bg: #f3f5fb;
+  --ink: #10162b;
+  --ink-dim: #5b6478;
+  --card-bg: rgba(255, 255, 255, 0.68);
+  --card-border: rgba(255, 255, 255, 0.9);
+  --field-bg: rgba(255, 255, 255, 0.9);
+ 
+  --radius-lg: 22px;
+  --radius-md: 14px;
+  --shadow-soft: 0 20px 45px -18px rgba(30, 40, 90, 0.28);
+}
+ 
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 8%, rgba(46, 107, 255, 0.20), transparent 40%),
+    radial-gradient(circle at 92% 18%, rgba(0, 200, 150, 0.20), transparent 40%),
+    radial-gradient(circle at 25% 92%, rgba(255, 107, 74, 0.16), transparent 42%),
+    radial-gradient(circle at 85% 88%, rgba(139, 92, 246, 0.16), transparent 42%),
+    var(--bg);
+  background-attachment: fixed;
+  padding: 48px 20px 90px;
+  text-align: center;
+}
+ 
+/* ---------------- Headings ---------------- */
+ 
+h1 {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -0.01em;
+  margin: 6px auto 4px;
+  background: linear-gradient(100deg, var(--blue) 0%, var(--teal) 55%, var(--coral) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+ 
+h1::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 5px;
+  margin: 16px auto 0;
+  border-radius: 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--coral) 0px, var(--coral) 6px,
+    transparent 6px, transparent 11px
+  );
+}
+ 
+h2 {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+  margin: 0 0 18px;
+  color: var(--ink);
+  text-align: left;
+}
+ 
+/* ---------------- Top nav buttons ---------------- */
+ 
+body > button {
+  font-family: 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fff;
+  background: linear-gradient(135deg, var(--blue), var(--blue-2));
+  border: none;
+  padding: 12px 26px;
+  margin: 8px 8px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 12px 24px -10px rgba(46, 107, 255, 0.55);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+ 
+body > button:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.05);
+  box-shadow: 0 16px 30px -10px rgba(46, 107, 255, 0.6);
+}
+ 
+body > button:nth-of-type(2) {
+  background: linear-gradient(135deg, var(--teal), var(--teal-2));
+  box-shadow: 0 12px 24px -10px rgba(0, 200, 150, 0.5);
+}
+ 
+body > button:nth-of-type(3) {
+  background: linear-gradient(135deg, var(--coral), var(--coral-2));
+  box-shadow: 0 12px 24px -10px rgba(255, 107, 74, 0.5);
+}
+ 
+/* ---------------- Forms as Glass Cards ---------------- */
+ 
+form {
+  text-align: left;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  max-width: 600px;
+  margin: 24px auto;
+  padding: 28px 30px 30px;
+  position: relative;
+  overflow: hidden;
+}
+ 
+/* thin gradient top bar, cycling color per form */
+form::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--blue), var(--teal));
+}
+ 
+form:nth-of-type(2)::before {
+  background: linear-gradient(90deg, var(--teal), var(--coral));
+}
+ 
+form:nth-of-type(3)::before {
+  background: linear-gradient(90deg, var(--coral), var(--violet));
+}
+ 
+form:nth-of-type(4)::before {
+  background: linear-gradient(90deg, var(--violet), var(--blue));
+}
+ 
+/* ---------------- Inputs ---------------- */
+ 
+form input {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--field-bg);
+  border: 1.5px solid rgba(16, 22, 43, 0.08);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+}
+ 
+form input::placeholder {
+  color: var(--ink-dim);
+}
+ 
+form input:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 4px rgba(46, 107, 255, 0.14);
+}
+ 
+/* ---------------- Form Buttons ---------------- */
+ 
+form button {
+  font-family: 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 11px 24px;
+  margin: 6px 10px 4px 0;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+ 
+form button[type="button"] {
+  color: #fff;
+  background: linear-gradient(135deg, var(--blue), var(--teal));
+  box-shadow: 0 10px 20px -8px rgba(46, 107, 255, 0.5);
+}
+ 
+form button[type="button"]:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+ 
+form button[type="reset"] {
+  background: rgba(16, 22, 43, 0.05);
+  color: var(--ink-dim);
+  border: 1.5px solid rgba(16, 22, 43, 0.1);
+}
+ 
+form button[type="reset"]:hover {
+  background: rgba(16, 22, 43, 0.09);
+  color: var(--ink);
+}
+ 
+/* ---------------- Result / Status text ---------------- */
+ 
+form p {
+  margin-top: 14px;
+  padding: 0;
+  min-height: 1.2em;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--teal);
+  word-break: break-word;
+  transition: padding 0.15s ease;
+}
+ 
+form p:not(:empty) {
+  padding: 10px 14px;
+  background: rgba(0, 200, 150, 0.1);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(0, 200, 150, 0.25);
+}
+ 
+/* ---------------- Responsive ---------------- */
+ 
+@media (max-width: 600px) {
+  form {
+    margin: 18px 8px;
+    padding: 22px 18px 26px;
+  }
+ 
+  h1 {
+    font-size: 1.9rem;
+  }
+ 
+  body > button {
+    padding: 10px 18px;
+    font-size: 0.88rem;
+  }
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Player</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<h1>Player Page</h1>
+<button onclick="location.href='index.html'">Home</button>
+
+<!-- Regisetr Player-->
+
+
+<form >
+<h2>Regisetr Player</h2>
+<input type="text" id="playername" placeholder="Player Name">
+<input type="number" id="playerage" placeholder="Player Age">
+<input type="text" id="playerrole" placeholder="Player Role">
+<input type="number" id="playerrun" placeholder="Runs Scored">
+<input type="text" id="playerwicket" placeholder="Wickets Taken">
+<input type="number" id="teamid" placeholder="Team Id">
+
+<button type="button" onclick="registerPlayer()">Register</button>
+<button type="reset">Clear</button>
+<p id="registerPlayer"></p>
+</form>
+
+<!-- Get Player-->
+
+<form >
+    <h2>Get Player</h2>
+ <input type="number" id="playerid" placeholder="Player Id">
+
+    
+<button type="button" onclick="getPlayer()">Get</button>
+<button type="reset">Clear</button>
+<p id="getPlayer"></p>
+</form>
+
+<!-- Update Player-->
+
+<form >
+    <h2>Update Player</h2>
+
+<input type="number" id="pid" placeholder="Player Id">
+<input type="text" id="pname" placeholder="Player Name">
+<input type="number" id="page" placeholder="Player Age">
+<input type="text" id="prole" placeholder="Player Role">
+<input type="number" id="prun" placeholder="Runs Scored">
+<input type="text" id="pwicket" placeholder="Wickets Taken">
+<input type="number" id="tid" placeholder="Team Id">
+
+<button type="button" onclick="updatePlayer()">Update</button>
+<button type="reset">Clear</button>
+<p id="updatePlayer"></p>
+</form>
+
+<!-- Delete Player-->
+
+<form >
+    <h2>Delete Player</h2>
+<input type="number" id="id" placeholder="Player Id">
+
+<button type="button" onclick="deletePlayer()">Delete</button>
+<button type="reset">Clear</button>
+<p id="deletePlayer"></p>
+</form>
+
+<script src="./sample.js"></script>
+</body>
+</html>

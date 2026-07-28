@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Match</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<h2>Match Page</h2>
+
+<button onclick="location.href='index.html'">Home</button>
+<script src="./sample.js"></script>
+
+<!--Register Match-->
+
+<form >
+    <h2>Register Match</h2>
+<input type="number" id="team1id" placeholder="Team1 Id">
+<input type="number" id="team2id" placeholder="Team2 Id">
+<input type="text" id="matchdate" placeholder="Match date">
+<input type="text" id="matchvenue" placeholder="Match Venue">
+<input type="text" id="matchresult" placeholder="Match Result">
+
+<button type="button"  onclick="registerMatch()">Register</button>
+<button type="reset">Clear</button>
+<p id="registerMatch"></p>
+</form>
+
+<!--Get Match-->
+<form >
+   <h2>Get Match</h2> 
+<input type="number" id="mid" placeholder="Match Number">
+
+
+<button type="button"  onclick="getMatch()">Get</button>
+<button type="reset">Clear</button>
+<p id="getMatch"></p>
+</form>
+
+<!--Upadet Match-->
+
+<form >
+    <h2>Update Match</h2>
+ <input type="number" id="matchid" placeholder="Match Number">
+<input type="number" id="t1id" placeholder="Team1 Id">
+<input type="number" id="t2id" placeholder="Team2 Id">
+<input type="text" id="mdate" placeholder="Match date">
+<input type="text" id="mvenue" placeholder="Match Venue">
+<input type="text" id="mresult" placeholder="Match Result">
+
+<button type="button"  onclick="updateMatch()">Update</button>
+<button type="reset">Clear</button>
+<p id="updateMatch"></p>
+</form>
+
+<!--Delete Match-->
+
+<form>
+    <h2>Delete Match</h2>
+<input type="number" id="id" placeholder="Match Number">
+
+<button type="button"  onclick="deleteMatch()">Delete</button>
+<button type="reset">Clear</button>
+<p id="deleteMatch"></p>
+</form>
+
+</body>
+</html>

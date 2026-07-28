@@ -4,6 +4,7 @@ import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -11,12 +12,14 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.ResponseBody;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.skillio.model.Player;
 import com.skillio.service.PlayerService;
 
 @RestController
+@CrossOrigin("*")
 public class PlayerController {
 
 @Autowired
@@ -49,8 +52,8 @@ public ResponseEntity<Player> addPlayer(@RequestBody Player pp) {
 }
 
 
-@PutMapping("/updatePlayer")
-public ResponseEntity<Player> updatePlayer(@RequestParam("upp")Long id , Player py) {
+@PutMapping("/updateplayers")
+public ResponseEntity<Player> updatePlayer(@RequestParam("upp")Long id , @RequestBody Player py) {
 	Player pd= ps.updatePlayer(id, py);
 	return ResponseEntity.ok(pd);
 }

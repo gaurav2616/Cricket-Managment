@@ -89,7 +89,7 @@ public Match updateMatch(Long id, Match mt) {
 			Optional<Team>td=tr.findById(teamId);
 			if (td.isPresent()) {
 				Team tp=td.get();
-				mt.setTeam1(tp);
+				mt.setTeam2(tp);
 			} else {
               throw new NotFoundException("Team Not Found");
 			}
