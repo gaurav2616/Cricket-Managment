@@ -64,4 +64,10 @@ public String deletePlayer(@RequestParam("rep")Long id) {
 	return ps.deletePlayer(id);
 	
 }
+@PutMapping("/transfer/{playerId}/{teamId}")
+public Player transferPlayer(@PathVariable Long playerId,
+                             @PathVariable Long teamId) {
+
+    return ps.transferPlayer(playerId, teamId);
+}
 }

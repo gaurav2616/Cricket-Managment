@@ -105,4 +105,30 @@ public String deletePlayer(Long id) {
 }
 
 
+
+public Player transferPlayer(Long playerId, Long teamId) {
+	Optional<Player>nt=pr.findById(playerId);
+	if (nt.isPresent()) {
+	
+		Optional<Team>tn=tr.findById(teamId);
+	    if (tn.isPresent()) {
+			Player pf=nt.get();
+			Team tf=tn.get();
+			
+			pf.setTeam(tf);
+			
+		  return  pr.save(pf);
+	    }else {
+		   
+			throw new NotFoundException("Team Not Found");
+		}
+	    
+	   
+	} else {
+        throw new NotFoundException("Player Not Found");
+	}
+	
+}
+
+
 }
